@@ -16,4 +16,4 @@ streamlit run API.py
 - Returns multiple post variations with error handling
 
 ---
-Built by Shanmugaapriyaa - github.com/ShaRiyaa5
+Built by Shanmugaapriyaa Swaminathan - github.com/ShaRiyaa5
